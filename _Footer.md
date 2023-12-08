@@ -1,0 +1,1 @@
+this is a custom footer. it appears at the bottom of the wiki page.
